@@ -82,7 +82,7 @@ const Navigation: React.FC<NavigationProps> = ({ activeTab, setActiveTab }) => {
               onClick={handleServicesClick}
               className={`${activeTab === 'services' ? 'text-white border-b-2 border-[#E8C5B0]' : 'text-[#E8C5B0]'} hover:text-white px-3 py-2 text-sm uppercase tracking-wider font-medium cursor-pointer whitespace-nowrap transition duration-300`}
             >
-              Services
+              Costing
             </button>
             <button
               onClick={handleIndustriesClick}
@@ -148,7 +148,7 @@ const Navigation: React.FC<NavigationProps> = ({ activeTab, setActiveTab }) => {
               }}
               className={`${activeTab === 'services' ? 'text-white border-l-4 border-[#E8C5B0]' : 'text-[#E8C5B0]'} hover:text-white block px-3 py-2 text-base font-medium cursor-pointer w-full text-left`}
             >
-              Services
+              Costing
             </button>
             <button
               onClick={() => {

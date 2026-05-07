@@ -8,25 +8,46 @@ const TestimonialsSection: React.FC = () => {
 
   const testimonials = [
     {
-      name: "Sarah Blackwood",
-      role: "CEO, Artisan Chocolates",
-      content: "Their expertise revolutionized our production process, reducing waste by 35% and significantly improving our product quality. A game-changer for our business.",
+      name: "Rajesh Sharma",
+      role: "Operations Head, Biscuit Manufacturing Company",
+      content: "We engaged for cost reduction in our biscuit manufacturing unit, and the results were immediate. Within 3 months, we achieved nearly 12% reduction in production cost through process improvements and better material utilization. Highly practical approach.",
       rating: 5,
-      avatar: "SB"
+      avatar: "RS"
     },
     {
-      name: "James Miller",
-      role: "Operations Director, Sweet Delights",
-      content: "The team's guidance in setting up our QC lab has been invaluable. Their attention to detail and industry knowledge is unmatched in the consulting space.",
+      name: "Neha Verma",
+      role: "Director, Food Processing Startup",
+      content: "The end-to-end support for our greenfield food processing plant was exceptional. From layout planning to vendor selection, everything was handled professionally, helping us start operations ahead of schedule.",
       rating: 5,
-      avatar: "JM"
+      avatar: "NV"
     },
     {
-      name: "Elena Lopez",
-      role: "Founder, Cacao Creations",
-      content: "From concept to launch, their support in developing our new product line was exceptional. They understand both the science and art of chocolate making.",
+      name: "Amit Kulkarni",
+      role: "Factory Manager, Confectionery Unit",
+      content: "Our production efficiency improved significantly after implementing the suggested changes. Line balancing and automation inputs helped us increase output by almost 18% without additional manpower.",
       rating: 5,
-      avatar: "EL"
+      avatar: "AK"
+    },
+    {
+      name: "Priya Nair",
+      role: "Founder, Premium Bakery Brand",
+      content: "The expertise in cookie and biscuit formulation is outstanding. The developed products had excellent taste, texture, and shelf life - ready for commercial scale.",
+      rating: 5,
+      avatar: "PN"
+    },
+    {
+      name: "Suresh Reddy",
+      role: "Business Owner, FMCG Startup",
+      content: "Unlike theoretical consultants, the guidance here is highly practical and implementation-focused. Every recommendation is backed by real industry experience.",
+      rating: 5,
+      avatar: "SR"
+    },
+    {
+      name: "Vikram Mehta",
+      role: "Managing Partner, Food Manufacturing Unit",
+      content: "The consulting fee was recovered within a few months through cost savings alone. The ROI-driven approach makes this service extremely valuable.",
+      rating: 5,
+      avatar: "VM"
     }
   ];
 
@@ -36,7 +57,7 @@ const TestimonialsSection: React.FC = () => {
         <div className={`text-center mb-8 sm:mb-12 transition-all duration-1000 ${isVisible ? 'animate-fade-in opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <h2 className="text-2xl sm:text-3xl font-bold text-[#381E1F] mb-3 sm:mb-4">What Our Clients Say</h2>
           <p className="text-base sm:text-lg text-[#6A4E42] max-w-3xl mx-auto px-4">
-            Hear from businesses we've helped transform their chocolate and confectionery operations.
+            Hear from businesses we have helped improve manufacturing performance and profitability.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">

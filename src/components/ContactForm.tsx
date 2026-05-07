@@ -102,7 +102,7 @@ const ContactForm: React.FC = () => {
                     value={formData.phone}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 rounded-md border border-[#C8B68E] focus:outline-none focus:ring-2 focus:ring-[#9B2335]"
-                    placeholder="+1 (555) 123-4567"
+                    placeholder="+91 98765 43210"
                   />
                 </div>
               </div>
@@ -206,7 +206,13 @@ const ContactForm: React.FC = () => {
               <div className="mt-8">
                 <h4 className="text-lg font-medium text-[#E8C5B0] mb-4">Connect With Us</h4>
                 <div className="flex space-x-4">
-                  <a href="#" className="w-10 h-10 rounded-full bg-[#381E1F] flex items-center justify-center text-[#C8B68E] hover:bg-[#9B2335] transition duration-300 cursor-pointer">
+                  <a
+                    href="https://www.linkedin.com/in/kotireddy-vanukuri-96a42612a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn profile"
+                    className="w-10 h-10 rounded-full bg-[#381E1F] flex items-center justify-center text-[#C8B68E] hover:bg-[#9B2335] transition duration-300 cursor-pointer"
+                  >
                     <Linkedin size={20} />
                   </a>
                   <a href="#" className="w-10 h-10 rounded-full bg-[#381E1F] flex items-center justify-center text-[#C8B68E] hover:bg-[#9B2335] transition duration-300 cursor-pointer">

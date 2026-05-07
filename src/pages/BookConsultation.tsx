@@ -142,7 +142,7 @@ const BookConsultation: React.FC = () => {
                       value={formData.phone}
                       onChange={handleInputChange}
                       className="w-full px-4 py-3 rounded-md border border-[#C8B68E] focus:outline-none focus:ring-2 focus:ring-[#9B2335]"
-                      placeholder="+1 (555) 123-4567"
+                      placeholder="+91 98765 43210"
                     />
                   </div>
                 </div>

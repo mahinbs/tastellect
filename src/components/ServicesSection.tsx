@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Factory, FlaskConical, Settings, TrendingUp, Leaf, ShieldCheck } from 'lucide-react';
+import { Factory, TrendingUp, FlaskConical, Settings, PackageSearch } from 'lucide-react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const ServicesSection: React.FC = () => {
@@ -8,34 +8,29 @@ const ServicesSection: React.FC = () => {
 
   const services = [
     {
-      icon: FlaskConical,
-      title: "Product Development",
-      description: "Recipes, prototyping, trials, and scaling your concepts to market-ready products."
-    },
-    {
-      icon: Settings,
-      title: "Process Design",
-      description: "Line configuration, equipment selection, process stabilisation, and flow optimization."
-    },
-    {
       icon: Factory,
-      title: "Factory Setup",
-      description: "Complete plant layouts, machinery sourcing, commissioning, and ROI calculations."
+      title: "Plant Setup Consulting",
+      description: "Layout planning, machinery selection, and utility design."
     },
     {
       icon: TrendingUp,
-      title: "Operational Excellence",
-      description: "Delivering productivity gains, yield improvements, process SOPs, and superior quality."
+      title: "Cost Optimization",
+      description: "Yield improvement, waste reduction, and process efficiency."
     },
     {
-      icon: Leaf,
-      title: "Sustainability Solutions",
-      description: "Integrating green manufacturing and energy-saving techniques into your operations."
+      icon: FlaskConical,
+      title: "Product Development",
+      description: "Cookies (Osmania, Jeera, Premium filled), confectionery and chocolates, and long shelf-life formulations."
     },
     {
-      icon: ShieldCheck,
-      title: "Regulatory & Compliance",
-      description: "FSSAI, HACCP, international standards compliance support, and QC Lab setup."
+      icon: Settings,
+      title: "Process & Automation",
+      description: "Line balancing, automation solutions, and productivity improvement."
+    },
+    {
+      icon: PackageSearch,
+      title: "Vendor & Sourcing Support",
+      description: "Raw material sourcing, packaging optimization, and cost benchmarking."
     }
   ];
 
@@ -43,9 +38,9 @@ const ServicesSection: React.FC = () => {
     <div ref={ref} className="py-16 sm:py-20 md:py-24 bg-[#1A1A1A]">
       <div className="max-w-[85rem] mx-auto px-4 sm:px-6 lg:px-8">
         <div className={`text-center mb-8 sm:mb-12 transition-all duration-1000 ${isVisible ? 'animate-fade-in opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h2 className="text-2xl sm:text-3xl font-bold text-[#E8C5B0] mb-3 sm:mb-4">Our Specialized Services</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#E8C5B0] mb-3 sm:mb-4">Core Services</h2>
           <p className="text-base sm:text-lg text-white max-w-3xl mx-auto px-4">
-            Comprehensive consulting solutions tailored to elevate your chocolate and confectionery business.
+            Practical consulting support designed to improve manufacturing performance and profitability.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
@@ -66,11 +61,7 @@ const ServicesSection: React.FC = () => {
             </div>
           ))}
         </div>
-        <div className={`text-center mt-8 sm:mt-10 transition-all duration-1000 delay-1000 ${isVisible ? 'animate-fade-in opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <button className="bg-[#6A4E42] text-white px-6 py-3 rounded-md font-medium hover:bg-[#381E1F] transition duration-300 hover:scale-105 transform cursor-pointer">
-            View All Services
-          </button>
-        </div>
+        <div className={`text-center mt-8 sm:mt-10 transition-all duration-1000 delay-1000 ${isVisible ? 'animate-fade-in opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}></div>
       </div>
     </div>
   );

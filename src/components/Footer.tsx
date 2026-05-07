@@ -16,9 +16,15 @@ const Footer: React.FC = () => {
               />
               <h3 className="text-lg sm:text-xl font-bold">Tastellect</h3>
             </div>
-            <p className="text-[#F7EFE6] mb-3 sm:mb-4 text-sm sm:text-base">Premium consulting services for the chocolate and confectionery industry since 2005.</p>
+            <p className="text-[#F7EFE6] mb-3 sm:mb-4 text-sm sm:text-base">Premium consulting services for the chocolate and confectionery industry since 2026.</p>
             <div className="flex justify-center sm:justify-start space-x-4">
-              <a href="#" className="text-[#C8B68E] hover:text-white transition duration-300 cursor-pointer">
+              <a
+                href="https://www.linkedin.com/in/kotireddy-vanukuri-96a42612a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
+                className="text-[#C8B68E] hover:text-white transition duration-300 cursor-pointer"
+              >
                 <Linkedin size={18} className="sm:w-5 sm:h-5" />
               </a>
               <a href="#" className="text-[#C8B68E] hover:text-white transition duration-300 cursor-pointer">

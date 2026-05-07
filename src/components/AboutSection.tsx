@@ -29,24 +29,19 @@ const AboutSection: React.FC<AboutSectionProps> = ({ onLearnMore, hideButton = f
                     {/* Content Side */}
                     <div className="space-y-6 order-1 lg:order-2">
                         <div className="inline-block px-4 py-2 bg-[#F7EFE6] text-[#9B2335] rounded-full text-sm font-semibold mb-2 border border-[#E8C5B0]">
-                            Discover Our Story
+                            About
                         </div>
                         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#381E1F] leading-tight">
-                            Company Overview
+                            Experience That Delivers Results
                         </h2>
                         <div className="w-20 h-1.5 bg-[#9B2335] rounded-full"></div>
 
                         <p className="text-lg text-[#6A4E42] leading-relaxed mt-6">
-                            <span className="font-bold text-[#381E1F]">Tastellect Consult Studio</span> is a specialized manufacturing advisory firm delivering end-to-end solutions in plant engineering, process optimization, product development, and strategic scale-up across food and allied industries.
+                            With over 27 years of hands-on experience in leading FMCG organizations like ITC Limited and Perfetti Van Melle, we specialize in delivering practical, result-oriented solutions for food manufacturing businesses.
                         </p>
 
                         <p className="text-lg text-[#6A4E42] leading-relaxed">
-                            With 27+ years of hands-on manufacturing leadership experience, including execution of multiple greenfield projects in large FMCG environments, we bring deep technical expertise combined with strong commercial judgment.
-                        </p>
-
-                        <p className="text-lg text-[#381E1F] font-semibold leading-relaxed border-l-4 border-[#9B2335] pl-4 italic bg-[#F7EFE6] py-2">
-                            We do not offer theoretical consulting. <br />
-                            We deliver implementable, measurable manufacturing outcomes.
+                            From greenfield project execution to cost optimization and product development, we help businesses achieve efficiency, scalability, and profitability.
                         </p>
 
                         {!hideButton && (
